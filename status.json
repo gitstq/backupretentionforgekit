@@ -1,0 +1,11 @@
+{
+  "name": "BackupRetentionForgeKit",
+  "slug": "backupretentionforgekit",
+  "topic": "备份保留策略工具：GFS 日/周/月/年保留判定、保留/删除集、统计与策略模拟、CLI",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 35,
+  "tests_total": 35,
+  "updated_at": "2026-12-30T16:47:34+08:00",
+  "note": "本地387个status.json无同名/同功能（含PromptProof等7个保留名核对）；web搜索GitHub精确名backupretentionforgekit无同名仓库"
+}
